@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/akvsx/akvsx/refs/heads/main/assets/doodle_2.svg" />
 
 <h2 align='center'>Hello Devs! &nbsp; I'm Akshay Vs</h2>
-<h3 align="center"> I'm a fully-stacked TypeScripter with an unhealthy relationship with Linux 🐧</h3>
+<h3 align="center"> I'm a fully-stacked engineer with an unhealthy relationship with Linux 🐧</h3>
 <h3 align="center"> 🌟 Writing Bugs since 2019! 🚀</h3>
 
 <br />
